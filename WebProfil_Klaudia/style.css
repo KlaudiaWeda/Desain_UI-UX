@@ -1,0 +1,164 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #eef2f7;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  background: #4aaddb;
+  width: 700px;
+  margin: 40px auto;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  position: relative;
+  border-bottom: 2px solid #007bff;
+  padding-bottom: 10px;
+}
+
+.profile-left img {
+  width: 200px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 2px solid #ccc;
+}
+
+.profile-right {
+  flex: 1;
+  margin-left: 20px;
+}
+
+.profile-right h1 {
+  margin: 0;
+  font-size: 26px;
+  color: #333;
+}
+
+.profile-right p {
+  margin: 4px 0;
+  font-size: 14px;
+  color: #555;
+}
+
+.category {
+  text-align: right;
+  font-size: 13px;
+  color: #666;
+}
+
+.about {
+  margin-top: 25px;
+}
+
+.about h2 {
+  text-align: center ;
+  color: #537699;
+  margin-bottom: 15px;
+  border-bottom: 1px solid #007bff;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+.about  {
+  font-size: 14px;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ===== Bagian Layout Tiga Kotak ===== */
+.content-row {
+  display: flex;
+  justify-content: space-between;  /* beri jarak antar kotak */
+  gap: 20px;
+  flex-wrap: wrap;                 /* agar responsif di layar kecil */
+  margin-top: 30px;
+}
+
+/* ===== Setiap Kotak Putih ===== */
+.content-box {
+  background: #81b7eb;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  padding: 20px;
+  flex: 1;
+  text-align: center;
+  min-height: 250px;     /* tinggi minimal biar sejajar */
+  max-height: 3px;     /* batasi supaya tidak terlalu panjang */
+  overflow: hidden;
+}
+
+/* ===== Judul Kotak ===== */
+.content-box h2 {
+  color: #d6dde6;
+  font-size: 15px;
+  border-bottom: 2px solid #007bff;
+  display: inline-block;
+  padding-bottom: 4px;
+  margin-bottom: 10px;
+}
+
+/* ===== Koleksi Foto ===== */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* dua kolom */
+  gap: 10px;
+  justify-items: center;
+}
+
+.gallery img {
+  width: 100%;
+  max-width: 150px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+}
+
+/* ===== Video Profil ===== */
+.content-box video {
+  width: 100%;
+  max-width: 300px;
+  height: 180px;
+  border-radius: 10px;
+  border: 2px solid #ddd;
+}
+
+/* ===== File Unduhan ===== */
+.downloads {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.btn {
+  background: #5c8ac0;
+  color: white;
+  text-decoration: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  display: inline-block;
+  transition: background 0.3s;
+  font-size: 10px;
+  width: 90%;
+  text-align: center;
+}
+
+.btn:hover {
+  background: #0056b3;
+}
