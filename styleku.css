@@ -1,0 +1,97 @@
+
+    body {
+    font-family: "Verdana", sans-serif;
+    background-color: #e6e6e6;
+    margin: 0;
+    padding: 20px;
+}
+/* Kontainer utama */
+.container {
+    width: 700px;
+    margin: 0 auto;
+    background-color: #43e44b;
+    border: 2px solid #999;
+    padding: 20px 30px;
+    box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+
+/* Judul utama */
+h1 {
+    text-align: center;
+    font-size: 24px;
+    color: hsl(0, 0%, 0%);
+    background-color: #56aaad;
+    margin-top: 0;
+    padding: 10px;
+    
+}
+
+
+/* Kutipan */
+.kutipan {
+    text-align: center;
+    background-color: #45b8cc;
+    border: 2px solid rgb(3, 45, 53);
+    margin: 15px 0;
+    padding: 10px;
+    font-style: italic;
+    font-size: 14px;
+}
+
+/* Link di bawah judul */
+h3 {
+    text-align: center;
+    margin: 10px 0;
+}
+
+h3 a {
+    text-decoration: none;
+    color: rgb(19, 0, 19);
+}
+
+h3 a:hover {
+    text-decoration: underline;
+}
+
+/* Gambar burung */
+.gambar {
+    text-align: center;
+    margin: 15px 0;
+}
+
+.gambar img {
+    width: 200px;
+    height: 150px; /* samakan tinggi semua gambar */
+    object-fit: cover; /* biar gambar tetap proporsional tanpa ketarik */
+    margin: 0 10px;
+    border: 2px solid #ccc;
+    border-radius: 6px;
+}
+
+/* Paragraf isi */
+p {
+    text-align: justify;
+    line-height: 1.6;
+    font-size: 14px;
+    color: #180101;
+}
+
+/* Huruf besar awal paragraf */
+.awal {
+    font-size: 40px;
+    font-weight: bold;
+    color: blue;
+    float: left;
+    height: 4;
+    margin-right: 3px;
+    line-height: 1;
+}
+
+/* Footer teks */
+.footer {
+    text-align: left;
+    font-weight: bold;
+    margin-top: 20px;
+    font-size: 14px;
+}
