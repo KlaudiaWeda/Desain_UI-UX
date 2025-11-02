@@ -1,0 +1,98 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f0f0f0;
+}
+
+/* Wadah utama */
+.container {
+  width: 500px;
+  margin: 40px auto;
+  border: 2px solid #555;
+  background-color: white;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+/* Header browser */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  background-color: #ddd;
+  border-bottom: 2px solid #aaa;
+}
+
+.address-bar {
+  border: 1px solid #777;
+  background-color: white;
+  padding: 5px 10px;
+  width: 60%;
+}
+
+/* Bagian warna atas */
+.top {
+  display: flex;
+}
+
+.top-left {
+  background-color: yellow;
+  width: 31%;
+  height: 60px;
+  border: 2px solid gray;
+  margin: 5px;
+}
+
+.top-right {
+  background-color: orangered;
+  width: 75%;
+  height: 60px;
+  border: 2px solid gray;
+  margin: 5px;
+}
+
+/* Bagian utama */
+.main {
+  display: flex;
+  height: 250px;
+}
+
+.left {
+  background-color: yellowgreen;
+  width: max-content;
+  max-width: 200%;
+  padding: 70px;
+  overflow: auto;
+  border: 2px solid gray;
+  margin: 1px;
+}
+
+.center {
+  background-color: lightgray;
+  width: 40%;
+  border: 2px solid gray;
+  margin: 2px;
+  padding: 4em;
+}
+
+.right {
+  background-color: deepskyblue;
+  width: max-content;
+  max-width: 200%;
+  padding: 70px;
+  overflow: auto;
+  border: 2px solid gray;
+  margin: 1px;
+}
+
+/* Footer */
+.footer {
+  background-color: blue;
+  width: 93%;
+  height: 40px;
+  border: 2px solid gray;
+  margin: 8px;
+  padding: 8px;
+
+}
