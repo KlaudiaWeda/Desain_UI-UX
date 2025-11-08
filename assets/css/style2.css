@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header{
+    background-color: rgb(9, 210, 103);
+    height: 100px;
+    line-height: 100px;
+}
+
+main{
+    display: flex;
+    height: 500px;
+    line-height: 500px;
+}
+
+article{
+    flex: 3;
+    order: 1;
+}
+
+aside{
+    flex: 1;
+    order: 2;
+    background-color: rgb(232, 229, 195);
+}
+
+nav{
+    flex: 1;
+    order: 3;
+    background-color: rgb(147, 225, 234);
+}
+footer{
+    background-color: darkseagreen;
+    height: 100px;
+    line-height: 100px;
+}
