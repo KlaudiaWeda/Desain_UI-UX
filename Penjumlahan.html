@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Penjumlahan Dua Bilangan</title>
+    <style>
+        input {
+            width: 200px;
+            padding: 8px;
+            font-size: 20px;
+            display: block;
+            margin-bottom: 10px;
+        }
+        .symbol {
+            font-size: 25px;
+            margin: 5px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <h3>Program Penjumlahan Dua Bilangan</h3>
+
+    <input type="number" id="angka1" onchange="hitung()">
+    <div class="symbol">+</div>
+    <input type="number" id="angka2" onchange="hitung()">
+    <div class="symbol">=</div>
+    <input type="number" id="hasil" readonly>
+
+    <script>
+        function hitung() {
+            let a = parseFloat(document.getElementById('angka1').value) || 0;
+            let b = parseFloat(document.getElementById('angka2').value) || 0;
+
+            document.getElementById('hasil').value = a + b;
+        }
+    </script>
+
+</body>
+</html>

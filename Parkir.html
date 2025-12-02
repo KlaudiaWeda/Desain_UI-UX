@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Hitung Biaya Parkir</title>
+    <style>
+        table {
+            border-collapse: collapse;
+            width: 60%;
+            margin-top: 20px;
+        }
+        th, td {
+            border: 1px solid black;
+            padding: 8px;
+            text-align: center;
+        }
+        th {
+            background-color: #f0f0f0;
+        }
+        input {
+            margin: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Program Menghitung Biaya Parkir</h2>
+
+    <label>Jam Masuk:</label>
+    <input type="number" id="jamMasuk" min="0" max="23">
+
+    <label>Jam Keluar:</label>
+    <input type="number" id="jamKeluar" min="0" max="23">
+
+    <button onclick="hitungParkir()">Tambahkan ke Tabel</button>
+
+    <table id="tabelHasil">
+        <tr>
+            <th>Jam Masuk</th>
+            <th>Jam Keluar</th>
+            <th>Lama</th>
+            <th>Keluaran Biaya</th>
+        </tr>
+    </table>
+
+    <script>
+        function hitungParkir() {
+            let masuk = parseInt(document.getElementById("jamMasuk").value);
+            let keluar = parseInt(document.getElementById("jamKeluar").value);
+
+            if (isNaN(masuk) || isNaN(keluar) || keluar <= masuk) {
+                alert("Jam masuk dan jam keluar harus terisi, dan jam keluar harus lebih besar!");
+                return;
+            }
+
+            let lama = keluar - masuk;
+            let biaya = lama <= 2 ? 3000 : 3000 + (lama - 2) * 1000;
+
+            let tabel = document.getElementById("tabelHasil");
+            let row = tabel.insertRow(-1);
+
+            row.insertCell(0).innerHTML = masuk;
+            row.insertCell(1).innerHTML = keluar;
+            row.insertCell(2).innerHTML = lama + " jam";
+            row.insertCell(3).innerHTML = biaya.toLocaleString("id-ID");
+        }
+    </script>
+
+</body>
+</html>
