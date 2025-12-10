@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Image Picker</title>
+
+    <style>
+        .container {
+            width: 350px;
+            padding: 10px;
+            border: 1px solid black;
+            margin: 20px;
+        }
+
+        #preview {
+            width: 300px;
+            border: 1px solid gray;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h3>Pilih Gambar</h3>
+
+        <select id="imageSelect">
+            <option value="">-- Pilih Gambar --</option>
+            <option value="bison.jpg">Bison</option>
+            <option value="gorila.jpg">Gorila</option>
+            <option value="harimau.jpg">Harimau</option>
+            <option value="kuda.jpg">Kuda</option>
+            <option value="elang.jpg">Elang</option>
+            <option value="singa.jpg">Singa</option>
+            <option value="komodo.jpg">Komodo</option>
+        </select>
+
+        <br>
+        <img id="preview" src="">
+    </div>
+
+    <script src="image-picker.js"></script>
+</body>
+</html>
