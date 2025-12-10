@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrasi Seminar</title>
+    <link rel="stylesheet" href="./node_modules/bootstrap/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css"> 
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <form>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">
+                <img src="asets/logo1.png" alt="Bootstrap" width="30" height="24">
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link " aria-current="page" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="registrasi.html">Reg Seminar</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="peserta.html">Reg Peserta</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="data.html">Data Peserta</a>
+                    </li>
+
+                </ul>
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                    <button class="btn btn-outline-success" type="submit">Search</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Close Navbar -->
+
+    <!-- Form -->
+<div class="container py-4">
+      <div class="card">
+        <div class="card-header"><h2>Form Registrasi Peserta</h2>
+      </div>
+        <div class="card-body">
+          <form>
+            <!-- Nama -->
+            <div class="mb-3 row">
+              <label for="nama" class="col-md-4 col-form-label"
+                >Nama Lengkap</label
+              >
+              <div class="col-md-8">
+                <input
+                  id="nama"
+                  name="nama"
+                  placeholder="Isikan nama lengkap anda"
+                  type="text"
+                  class="form-control"
+                />
+              </div>
+            </div>
+
+            <!-- Tempat Lahir -->
+            <div class="mb-3 row">
+              <label for="tempat_lahir" class="col-md-4 col-form-label"
+                >Tempat Lahir</label
+              >
+              <div class="col-md-8">
+                <input
+                  id="tempat_lahir"
+                  name="tempat_lahir"
+                  placeholder="Isikan Kota/Kab"
+                  type="text"
+                  class="form-control"
+                />
+              </div>
+            </div>
+
+            <!-- Tanggal Lahir -->
+            <div class="mb-3 row">
+              <label for="tanggal_lahir" class="col-md-4 col-form-label"
+                >Tanggal Lahir</label
+              >
+              <div class="col-md-8">
+                <input
+                  id="tanggal_lahir"
+                  name="tanggal_lahir"
+                  type="date"
+                  class="form-control"
+                />
+              </div>
+            </div>
+
+            <!-- Gender -->
+            <div class="mb-3 row">
+              <label class="col-md-4 col-form-label">Gender</label>
+              <div class="col-md-8 d-flex gap-3">
+                <div class="form-check">
+                  <input
+                    class="form-check-input"
+                    type="radio"
+                    name="gender"
+                    id="gender1"
+                    value="laki_laki"
+                  />
+                  <label class="form-check-label" for="gender1"
+                    >Laki-laki</label
+                  >
+                </div>
+
+                <div class="form-check">
+                  <input
+                    class="form-check-input"
+                    type="radio"
+                    name="gender"
+                    id="gender2"
+                    value="perempuan"
+                  />
+                  <label class="form-check-label" for="gender2"
+                    >Perempuan</label
+                  >
+                </div>
+              </div>
+            </div>
+
+            <!-- Email -->
+            <div class="mb-3 row">
+              <label for="email" class="col-md-4 col-form-label">Email</label>
+              <div class="col-md-8">
+                <input
+                  id="email"
+                  name="email"
+                  placeholder="Isikan Email utama anda"
+                  type="email"
+                  class="form-control"
+                />
+              </div>
+            </div>
+
+            <!-- Status -->
+            <div class="mb-3 row">
+              <label for="status" class="col-md-4 col-form-label"
+                >Status Peserta</label
+              >
+              <div class="col-md-8">
+                <select id="status" name="status" class="form-select">
+                  <option value="mahasiswa">Mahasiswa</option>
+                  <option value="dosen">Dosen</option>
+                  <option value="karyawan">Karyawan</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Submit -->
+            <div class="row">
+              <div class="offset-md-4 col-md-8">
+                <button type="submit" class="btn btn-secondary w-100">
+                  Submit
+                </button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+    <!-- / Form -->
+    <script src="./node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
